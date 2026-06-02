@@ -1,5 +1,3 @@
-import sys
-print(sys.executable)
 import numpy as np
 
 a = np.array([
@@ -10,7 +8,6 @@ a = np.array([
 
 # First column
 print(a[:,0])
-# [11 44 77]
 
 # Last row
 print(a[-1])
@@ -18,5 +15,3 @@ print(a[-1])
 
 # Subarray
 print(a[:2,1:])
-# [[22 33]
-#  [55 66]]
